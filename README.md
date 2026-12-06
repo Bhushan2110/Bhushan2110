@@ -1,4 +1,3 @@
-PART 2: PROFILE README (repo: Bhushan2110, file: README.md)
 Hi, I'm Bhushan Thakur
 
 AI Analyst working with machine learning, generative AI and data-driven applications.
@@ -27,5 +26,6 @@ Grape Leaf Disease Detection	CNN that spots leaf disease from images
 Emotion Recognition	Reads facial expressions and classifies emotion
 JARVIS AI Assistant	Python personal assistant with command handling
 Developer Portfolio	Interactive portfolio site
+
 Connect
 LinkedIn: https://www.linkedin.com/in/bhushan-thakur-67179631a/
